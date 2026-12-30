@@ -1,0 +1,8 @@
+{
+  "name": "load-check",
+  "version": "0.1.0",
+  "description": "CPU and RAM per app at the start of every Claude Code session on macOS, with help closing heavy apps.",
+  "author": { "name": "Lucas Schimidt Coelho" },
+  "repository": "https://github.com/lucasschimidtc/load-check",
+  "license": "MIT"
+}

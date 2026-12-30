@@ -1,0 +1,8 @@
+{
+  "name": "load-check",
+  "description": "See what is slowing your Mac down before Claude Code starts working.",
+  "owner": { "name": "Lucas Schimidt Coelho" },
+  "plugins": [
+    { "name": "load-check", "source": "./", "description": "CPU and RAM per app at the start of every Claude Code session, with help closing heavy apps." }
+  ]
+}
